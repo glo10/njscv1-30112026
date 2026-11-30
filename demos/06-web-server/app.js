@@ -15,7 +15,6 @@ import { createServer } from "node:http";
  *  Body : corps de la réponse (ex: HTML, CSS, image, JSON, PDF...)
  */
 
-
 export const app = createServer(function (req, res) {
   console.log("req", req);
   const { method, url } = req;
