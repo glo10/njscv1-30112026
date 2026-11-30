@@ -1,0 +1,677 @@
+{
+  "rss": {
+    "$": {
+      "version": "2.0",
+      "xmlns:atom": "http://www.w3.org/2005/Atom",
+      "xmlns:media": "http://search.yahoo.com/mrss/",
+      "xmlns:content": "http://purl.org/rss/1.0/modules/content/"
+    },
+    "channel": {
+      "title": "International : Toute l’actualité sur Le Monde.fr.",
+      "description": "International  - Découvrez gratuitement tous les articles, les vidéos et les infographies de la rubrique International sur Le Monde.fr.",
+      "copyright": "Le Monde - L’utilisation des flux RSS du Monde.fr est réservée à un usage strictement personnel, non professionnel et non collectif. Toute autre exploitation doit faire l’objet d’une autorisation et donner lieu au versement d’une rémunération. Contact : syndication@lemonde.fr",
+      "link": "https://www.lemonde.fr/international/rss_full.xml",
+      "pubDate": "Mon, 30 Nov 2026 06:55:44 +0000",
+      "language": "fr",
+      "atom:link": {
+        "$": {
+          "href": "https://www.lemonde.fr/international/rss_full.xml",
+          "rel": "self",
+          "type": "application/rss+xml"
+        }
+      },
+      "item": [
+        {
+          "title": "EN DIRECT, guerre en Ukraine : l’Estonie ferme officiellement sa frontière avec la Russie",
+          "pubDate": "Mon, 30 Nov 2026 07:08:09 +0100",
+          "updated": "Mon, 30 Nov 2026 07:43:24 +0100",
+          "description": "L’Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale ; celle-ci a été décidée après qu’a été déjouée, début novembre, une tentative présumée de sabotage contre une usine de drones près de Tallinn, imputée à Moscou.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-officiellement-sa-frontiere-avec-la-russie_6816226_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-officiellement-sa-frontiere-avec-la-russie_6816226_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/1149/0/8162/4081/644/322/60/0/612ce6a_ftp-1-afnz0ty7tnmk-afp-d8yr2t3.jpg"
+            },
+            "media:description": {
+              "_": "Des voyageurs attendent pour monter dans un bus reliant Tallinn à Saint-Pétersbourg, avant la fermeture de la frontière, le 29 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "WOJTEK RADWANSKI/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 1
+        },
+        {
+          "title": "EN DIRECT, élections en Espagne : après la victoire de la droite aux législatives, les dernières informations et réactions",
+          "pubDate": "Mon, 30 Nov 2026 07:07:20 +0100",
+          "updated": "Mon, 30 Nov 2026 07:37:10 +0100",
+          "description": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste ouvrier espagnol obtiendrait quant à lui 116 sièges.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-victoire-de-la-droite-aux-legislatives-les-dernieres-informations-et-reactions_6816331_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/30/408/0/7441/3720/644/322/60/0/b69625d_ftp-1-tzoizcx6b5nj-6d29b205e012457ea68265a8ff7c6906-0-e97852350a1546e391de9afa229c3f74.jpg"
+            },
+            "media:description": {
+              "_": "Des partisans d’Alberto Nuñez Feijoo, le chef du Parti populaire (PP, droite), à Madrid, le 29 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Bernat Armangue/AP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 2
+        },
+        {
+          "title": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+          "pubDate": "Mon, 30 Nov 2026 06:53:11 +0100",
+          "updated": "Mon, 30 Nov 2026 07:33:48 +0100",
+          "description": "En 2019, les habitants de l’île de Bougainville ont voté pour l’indépendance, que Port Moresby refuse toujours de leur accorder. Pour s’assurer l’appui de Pékin au Conseil de sécurité de l’ONU, le gouvernement papouasien est prêt à sacrifier ses liens avec Taïpei.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/30/0/0/4157/2078/644/322/60/0/362e593_ftp-1-aufxk2jj1ok6-afp-d8zj3zq.jpg"
+            },
+            "media:description": {
+              "_": "Le premier ministre de la Papouasie-Nouvelle-Guinée, James Marape, et le président chinois, Xi Jinping, lors du sommet de la Coopération économique pour l’Asie-Pacifique à Shenzhen (Chine), le 19 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "GREG BAKER/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 3
+        },
+        {
+          "title": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
+          "pubDate": "Mon, 30 Nov 2026 06:30:12 +0100",
+          "description": "Engagée pendant plusieurs années dans la lutte contre le VIH, l’écrivaine et poétesse franco-rwandaise rend, dans un entretien au « Monde », un hommage appuyé aux activistes du Nord et du Sud qui ont permis l’accès aux traitements pour tous et l’ont aidée à combattre la honte.",
+          "guid": {
+            "_": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/28/1032/0/2858/1429/644/322/60/0/1bf7400_upload-1-qx7yhi6klgl4-beata-umubyeyi-mairesse.jpg"
+            },
+            "media:credit": {
+              "_": "YANN LEGENDRE",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 4
+        },
+        {
+          "title": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
+          "pubDate": "Mon, 30 Nov 2026 06:00:07 +0100",
+          "description": "Chaque hiver, les 30 millions d’habitants de la capitale indienne sont plongés dans une intense pollution atmosphérique aux conséquences sanitaires et économiques faramineuses.",
+          "guid": {
+            "_": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/10/280/0/3528/1764/644/322/60/0/b5a2a21_ftp-1-ybubmvc4br1b-2026-11-10t053842z-159541333-rc2rkoany7qq-rtrmadp-3-asia-weather-southasia-pollution.JPG"
+            },
+            "media:description": {
+              "_": "Sur le Chemin du devoir (Kartavya Path), près de l’India Gate, sous un brouillard de pollution, à New Delhi, le 10 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Anushree Fadnavis/REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 5
+        },
+        {
+          "title": "Elections en Espagne : la victoire des conservateurs ouvre les portes du pouvoir au parti d’extrême droite Vox",
+          "pubDate": "Mon, 30 Nov 2026 05:30:25 +0100",
+          "updated": "Mon, 30 Nov 2026 07:37:49 +0100",
+          "description": "Au pouvoir depuis huit ans, le premier ministre socialiste, Pedro Sanchez, a reconnu sa défaite. Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec le parti d’extrême droite Vox, d’une confortable majorité absolue.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/1000/0/6000/3000/644/322/60/0/c4c0635_ftp-1-swl0ekanirce-fa2422c57aec4ee69498685d4b289ecc-0-ab8ac5583d59498eb22c04663f085b5d.jpg"
+            },
+            "media:description": {
+              "_": "Un portrait du leader du Parti populaire, Alberto Nuñez Feijoo, est brandi par des supporteurs de la formation conservatrice, après l’annonce des résultats des législatives, à Madrid, le 29 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Bernat Armangue/AP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 6
+        },
+        {
+          "title": "Cour pénale internationale : les Etats membres tentent de s’unir pour contrer les sanctions américaines",
+          "pubDate": "Mon, 30 Nov 2026 05:15:06 +0100",
+          "updated": "Mon, 30 Nov 2026 06:06:06 +0100",
+          "description": "Dans quatre mois, les Etats-Unis pourraient activer les sanctions prises contre la CPI en octobre. Réunis cette semaine à La Haye pour leur assemblée annuelle, les 125 Etats membres de l’institution internationale doivent décider de la réponse face à Washington. Donald Trump veut la « démanteler ».",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/cour-penale-internationale-les-125-pays-signataires-se-reunissent-pour-tenter-de-sauver-l-institution_6816586_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/960/0/5760/2880/644/322/60/0/fd7189e_upload-1-qzdmgtymxzlj-2026-02-06t110159z-1214434818-rc2n9iaq31q1-rtrmadp-3-usa-trump-retribution-sanctions.JPG"
+            },
+            "media:description": {
+              "_": "Lors de la 24ᵉ session de l’Assemblée des Etats parties à la Cour pénale internationale, à La Haye (Pays-Bas), le 4 décembre 2025.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Geert Vanden Wijngaert/REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 7
+        },
+        {
+          "title": "Dmitri Mouratov, une des dernières voix libres de la Russie anti-Poutine",
+          "pubDate": "Mon, 30 Nov 2026 05:00:18 +0100",
+          "description": "« Novaïa Gazeta », le média indépendant russe créé après la chute de l’URSS, a été contraint à la fermeture le 9 novembre. Dans ce podcast, son fondateur Dmitri Mouratov revient sur son combat pour la paix et la libération des prisonniers politiques russes, tandis que Benjamin Quénelle, journaliste du « Monde » spécialiste de la Russie, analyse le durcissement extrême du régime face aux paroles dissidentes.",
+          "guid": {
+            "_": "https://www.lemonde.fr/podcasts/article/2026/11/30/dmitri-mouratov-une-des-dernieres-voix-libres-de-la-russie-anti-poutine_6816585_5463015.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/podcasts/article/2026/11/30/dmitri-mouratov-une-des-dernieres-voix-libres-de-la-russie-anti-poutine_6816585_5463015.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/27/0/0/1800/900/644/322/60/0/ced294e_upload-1-gjvago0xdtpe-muratov-hdm.jpeg"
+            },
+            "media:description": {
+              "_": "Après 33 ans d’existence, le média russe « Novaïa Gazeta » fondé par Dmitri Mouratov a annoncé sa fin. ",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Ramil Sitdikov / REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 8
+        },
+        {
+          "title": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+          "pubDate": "Mon, 30 Nov 2026 04:14:50 +0100",
+          "updated": "Mon, 30 Nov 2026 04:30:48 +0100",
+          "description": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
+          "guid": {
+            "_": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/25/516/0/3600/1800/644/322/60/0/e3665c9_ftp-1-tnr5cz5hergn-afp-d8fa4nv.jpg"
+            },
+            "media:description": {
+              "_": "Des membres d’une équipe de la Croix-Rouge congolaise portent le cercueil d’une femme soupçonnée d’être morte du virus Ebola, à Bunia (République démocratique du Congo), le 7 juin 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "JOSPIN MWISHA/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 9
+        },
+        {
+          "title": "En Chine, l’exécution de Wu Kai, blogueur qui dénonçait des groupes mafieux chinois",
+          "pubDate": "Mon, 30 Nov 2026 03:30:05 +0100",
+          "updated": "Mon, 30 Nov 2026 07:37:08 +0100",
+          "description": "Ses amis avaient perdu tout contact avec l’activiste, connu pour ses investigations sur des centres d’arnaque en ligne de groupes mafieux. C’est par un article de presse qu’ils ont appris les conditions de son exécution, ainsi que la condamnation de ses ravisseurs.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/122/0/5000/2500/644/322/60/0/2f23cb7_upload-1-s0ftdl4hx00z-1793261377916-img-3343-jpg.jpg"
+            },
+            "media:description": {
+              "_": "Une photo du blogueur chinois Wu Kai, diffusé sur le compte Weibo du journaliste Hu Xijin.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Hu Xijin/Weibo",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 10
+        },
+        {
+          "title": "Elections en Espagne : la victoire de la droite saluée par Giorgia Meloni, Donald Trump et plusieurs présidents conservateurs d’Amérique latine",
+          "pubDate": "Mon, 30 Nov 2026 03:29:21 +0100",
+          "updated": "Mon, 30 Nov 2026 07:22:34 +0100",
+          "description": "De Rome à Buenos Aires en passant par Washington et Jérusalem, les dirigeants de droite ont félicité Alberto Nuñez Feijoo, et certains ont aussi célébré celle de son allié d’extrême droite, Santiago Abascal.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/victoire-de-la-droite-et-de-l-extreme-droite-en-espagne-reactions-internationales-apres-les-legislatives_6816484_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/victoire-de-la-droite-et-de-l-extreme-droite-en-espagne-reactions-internationales-apres-les-legislatives_6816484_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/1000/0/6000/3000/644/322/60/0/4dc7a22_ftp-1-yuxq1zuzn2xt-afp-d8ze8ur.jpg"
+            },
+            "media:description": {
+              "_": "Le leader du Parti populaire (PP, droite), Alberto Nuñez Feijoo, s’adresse à ses supporteurs, à Madrid, le 29 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "PATRICIA DE MELO MOREIRA/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 11
+        },
+        {
+          "title": "Cisjordanie : Israël ouvre deux enquêtes après des attaques de journalistes étrangers par des colons",
+          "pubDate": "Mon, 30 Nov 2026 02:44:52 +0100",
+          "updated": "Mon, 30 Nov 2026 07:31:38 +0100",
+          "description": "Dimanche, deux Allemands et une Espagnole ont été agressés par des colons israéliens dans la vallée du Jourdain. Les violences de ce genre contre des reporters se sont multipliées ces derniers mois.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/10/16/95/0/1024/512/644/322/60/0/24e644a_ftp-1-4f5zsq0694lr-afp-d3hv2gx-1024.jpg"
+            },
+            "media:description": {
+              "_": "La photojournaliste américaine Heidi Levine est évacuée par ambulance après avoir été attaquée par des colons dans le village d’Abu Falah. A Ramallah (Cisjordanie occupée), le 16 octobre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "AHMAD GHARABLI/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 12
+        },
+        {
+          "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser le territoire palestinien",
+          "pubDate": "Sun, 29 Nov 2026 22:23:03 +0100",
+          "updated": "Mon, 30 Nov 2026 07:44:30 +0100",
+          "description": "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023. Il n’était pas clair dans l’immédiat quand ce déploiement pilote aurait lieu.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/291/0/3490/1745/644/322/60/0/6e7421b_ftp-1-lvzqnll3kvv5-afp-d8y84b8.jpg"
+            },
+            "media:description": {
+              "_": "Dans le camp de réfugiés de Nousseirat, au centre de la bande de Gaza, le 29 novembre 2026. ",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "EYAD BABA / AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 13
+        },
+        {
+          "title": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
+          "pubDate": "Sun, 29 Nov 2026 21:33:46 +0100",
+          "updated": "Sun, 29 Nov 2026 21:48:32 +0100",
+          "description": "Les propos de Mansour Abbas, qui dirige le parti islamiste modéré RAAM pourraient lever un obstacle à la participation de son parti à une coalition gouvernementale menée par le centriste Gadi Eisenkot, rival du premier ministre sortant, Benyamin Nétanyahou.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/16/474/0/5694/2847/644/322/60/0/8a0616a_ftp-1-xuhammmrnori-2026-11-16t143408z-831067712-rc21poano0i3-rtrmadp-3-israel-politics.JPG"
+            },
+            "media:description": {
+              "_": "Mansour Abbas, chef du parti RAAM, assiste à une réunion de groupe parlementaire à la Knesset, à Jérusalem, le 16 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Ronen Zvulun / REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 14
+        },
+        {
+          "title": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
+          "pubDate": "Sun, 29 Nov 2026 21:24:35 +0100",
+          "updated": "Sun, 29 Nov 2026 21:51:49 +0100",
+          "description": "La coalition a annoncé avoir intercepté trois missiles de croisière et un drone du mouvement pro-iranien visant l’ouest du royaume, ciblé régulièrement depuis la reprise du conflit au Yémen cet été.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/29/60/0/1920/960/644/322/60/0/a0217af_ftp-1-sujqhjgqsxoy-2026-11-29t004737z-306157597-rc2bxoarj2ui-rtrmadp-3-iran-crisis-saudi-yemen-houthis.JPG"
+            },
+            "media:description": {
+              "_": "Au Yémen, le 28 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "SAUDI-LED COALITION / via REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 15
+        },
+        {
+          "title": "Au large de la Mauritanie, plus de 3 000 migrants secourus au cours des dix derniers jours",
+          "pubDate": "Sun, 29 Nov 2026 21:11:00 +0100",
+          "description": "Des milliers de personnes sont mortes ou ont disparu en tentant de rejoindre l’Europe par la mer ces dernières années. Mais le phénomène s’est amplifié ces derniers mois, avec un nombre de départs en forte augmentation, depuis les côtes du Sénégal et de la Gambie, notamment.",
+          "guid": {
+            "_": "https://www.lemonde.fr/afrique/article/2026/11/29/au-large-de-la-mauritanie-plus-de-3-000-migrants-secourus-au-cours-des-dix-derniers-jours_6816385_3212.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/afrique/article/2026/11/29/au-large-de-la-mauritanie-plus-de-3-000-migrants-secourus-au-cours-des-dix-derniers-jours_6816385_3212.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/07/21/278/0/6480/3240/644/322/60/0/bbaf575_upload-1-wbnnplm6s6bu-000-36g837n.jpg"
+            },
+            "media:description": {
+              "_": "Un canot transportant des migrants originaires de la Sierra Leone, de Mauritanie, du Ghana, du Yémen, du Soudan, du Mali et de Guinée arrive au port de La Restinga, sur l’île canarienne de Hierro, le 14 septembre 2024. ",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "ANTONIO SEMPERE/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 16
+        },
+        {
+          "title": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient",
+          "pubDate": "Sun, 29 Nov 2026 20:08:16 +0100",
+          "updated": "Sun, 29 Nov 2026 23:24:30 +0100",
+          "description": "« Soyons clairs : nous ne disposons d’aucune preuve, ni en interne ni provenant du Pentagone, indiquant que Starlink ait été utilisé par des forces iraniennes », a réagi l’entreprise sur X.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/10/27/292/0/3500/1750/644/322/60/0/abb5f75_ftp-1-4v6ir02kuzqy-2026-10-27t100017z-1086144442-rc2srlaw086n-rtrmadp-3-israel-cyber-discovertech-starlink.JPG"
+            },
+            "media:description": {
+              "_": "Logo de Starlink et la silhouette d’Elon Musk, le 11 juin 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Dado Ruvic / REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 17
+        },
+        {
+          "title": "Elections législatives en Espagne : le projet du parti Vox, entre « remigration », priorité nationale et déréglementation",
+          "pubDate": "Sun, 29 Nov 2026 20:00:02 +0100",
+          "updated": "Mon, 30 Nov 2026 06:57:49 +0100",
+          "description": "Déjà membre de quatre gouvernements régionaux aux côtés des conservateurs du Parti populaire, la formation d’extrême droite menée par Santiago Abascal espère sceller une alliance similaire à l’échelle nationale, à la suite du scrutin du dimanche 29 novembre.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/elections-legislatives-en-espagne-le-projet-du-parti-vox-entre-remigration-priorite-nationale-et-dereglementation_6816380_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/27/369/0/4590/2295/644/322/60/0/017814b_ftp-1-irvdm18oliph-afp-d8vb76p.jpg"
+            },
+            "media:description": {
+              "_": "Le leader du parti d’extrême droite Vox, Santiago Abascal, lors de son meeting de fin de campagne, à Valence (Espagne), le 27 novembre 2026. ",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "JAIME REINA/AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 18
+        },
+        {
+          "title": "En Israël, une enquête sur l’utilisation par l’armée de Palestiniens comme boucliers humains suscite des réactions hostiles",
+          "pubDate": "Sun, 29 Nov 2026 19:30:00 +0100",
+          "updated": "Mon, 30 Nov 2026 04:12:17 +0100",
+          "description": "Diffusé sur la télévision publique israélienne malgré les tentatives de censure, un documentaire révèle l’ampleur du « protocole moustique » au sein de l’armée. Des Palestiniens soumis à cette pratique consistant à être utilisés comme boucliers humains ont témoigné auprès du « Monde ».",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-une-enquete-sur-l-utilisation-de-palestiniens-comme-boucliers-humains-suscite-des-reactions-hostiles_6816377_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-une-enquete-sur-l-utilisation-de-palestiniens-comme-boucliers-humains-suscite-des-reactions-hostiles_6816377_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/19/1008/0/6080/3040/644/322/60/0/5d7b189_ftp-1-v6nf3jgct7bc-2026-11-19t165840z-1981816600-rc21roala5yw-rtrmadp-3-israel-palestinians-gaza.JPG"
+            },
+            "media:description": {
+              "_": "Un convoi militaire israélien à Gaza, observé depuis le côté israélien de la frontière, le 19 novembre 2026.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "Amir Cohen/REUTERS",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 19
+        },
+        {
+          "title": "Aux Philippines, les proches de victimes de la guerre contre la drogue face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+          "pubDate": "Sun, 29 Nov 2026 18:00:07 +0100",
+          "updated": "Mon, 30 Nov 2026 07:22:58 +0100",
+          "description": "Alors que débute devant la Cour pénale internationale, lundi 30 novembre, le procès historique de l’ancien président Rodrigo Duterte, les familles des victimes de son impitoyable lutte contre la drogue, vulnérables et marginalisées, espèrent enfin un début de justice.",
+          "guid": {
+            "_": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+            "$": {
+              "isPermaLink": "true"
+            }
+          },
+          "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+          "media:content": {
+            "$": {
+              "width": "644",
+              "height": "322",
+              "url": "https://img.lemde.fr/2026/11/26/688/0/8256/4128/644/322/60/0/aa5af50_ftp-1-zvg8gp395sb0-afp-d8n89a9.jpg"
+            },
+            "media:description": {
+              "_": "Llore Pasco (au centre, à gauche), mère de victimes de la « guerre contre la drogue » de l’ex-président philippin Rodrigo Duterte, à Manille, le 26 novembre 2026, avant de s’envoler pour La Haye afin d’assister au procès de l’ancien dirigeant devant la Cour pénale internationale.",
+              "$": {
+                "type": "plain"
+              }
+            },
+            "media:credit": {
+              "_": "JAM STA ROSA / AFP",
+              "$": {
+                "scheme": "urn:ebu"
+              }
+            }
+          },
+          "id": 20
+        }
+      ]
+    }
+  }
+}
