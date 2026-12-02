@@ -80,6 +80,11 @@ Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 - [Express utilisation middleware](https://expressjs.com/fr/guide/using-middleware.html)
 - [Express moteur de template](https://expressjs.com/fr/guide/using-template-engines.html)
 
+## Moteurs de template
+
+- [EJS](https://ejs.co/docs/)
+- [PUG](https://pugjs.org/api/getting-started.html)
+
 ### MongoDB
 
 - [Documentation avec l'utilisation de Node](https://www.mongodb.com/docs/languages/javascript/)
