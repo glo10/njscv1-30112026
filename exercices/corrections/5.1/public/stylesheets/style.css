@@ -1,0 +1,31 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #00B7FF;
+  padding-top: 1rem;
+  text-align: center;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .5rem;
+}
+
+main section {
+  display: flex;
+  flex-direction: column;
+  border : 1px solid #ccc;
+  padding: .5rem;
+}
+
+main section h2 {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+}
