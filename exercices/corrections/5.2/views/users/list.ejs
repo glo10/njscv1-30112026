@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liste des utilisateurs</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+    <main>
+    <% users.forEach(user => { %>
+        <section>
+            <h2><%= user.login %></h2>
+            <img src="<%= user.avatar_url%>" alt="User profil picture">
+            <a href="/users/<%= user.login %>">Details</a>
+        </section>
+    <% }) %>
+    </main>
+</body>
+</html>

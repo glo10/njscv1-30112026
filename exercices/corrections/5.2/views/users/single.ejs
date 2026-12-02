@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utiliseur <%= user.login %></title>
+</head>
+<body>
+    <header>
+        <h1><%= user.login %></h1>
+    </header>
+    <main>
+        <section>
+            <h2><%= user.name %></h2>
+            <img src="<%= user.avatar_url%>" alt="profil picture">
+            <p> Entreprise : <%= user.company??"Non communiqué" %></p>
+            <p>Les liens</p>
+            <ul>
+                <li><a href="<%= user.url %>" target="_blank">GitHub</a></li>
+                <li><a href="<%= user.repos_url %>" target="_blank">Dépôts</a>  </li>
+                <li><a href="<%= user.followers_url %>" target="_blank">Followers</a></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

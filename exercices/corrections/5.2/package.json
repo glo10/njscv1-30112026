@@ -1,0 +1,19 @@
+{
+  "name": "5.2",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "SET DEBUG=5.2:* & npm start",
+    "dev:port": "SET DEBUG=5.2:* & SET PORT=5200 & npm start",
+    "dev:env": "node --env-file=.env --watch ./bin/www",
+    "start": "node --watch ./bin/www"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.7",
+    "debug": "~4.4.3",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "http-errors": "~2.0.1",
+    "morgan": "^1.12.1"
+  }
+}
