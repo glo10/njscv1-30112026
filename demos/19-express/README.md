@@ -1,4 +1,4 @@
-# Methodo travail node
+# Methodologie mise en place d'un router et des routes avec Express
 
 1. Définir les routes dans /routes (pour chaque route, associer une vue ou une réponse JSON en direct)
 - 1 fichier route par thématique (par exemple users.js, products.js, catalogs.js, etc)
