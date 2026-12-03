@@ -34,13 +34,15 @@ export async function save(team) {
       JSON.parse(content.toString()),
     );
   } catch (error) {
-    return null;
+    teams = [];
   }
   team.id = teams.length + 1;
   teams.push(team);
   return writeFile(filename, JSON.stringify(teams, null, 2))
     .then(() => team) // () => team idem que function(team) { return team }
-    .catch(() => null);
+    .catch(() => {
+      return null
+    });
 }
 
 export async function update(id, newData) {

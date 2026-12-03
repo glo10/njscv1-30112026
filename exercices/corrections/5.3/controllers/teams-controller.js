@@ -28,8 +28,8 @@ export const save = async (req, res) => {
   // team est ajouté par middleware validateTeamMiddleware() appelé par le router juste avant cette fonction
   const { team } = req; 
   model
-    .save(team)
-    .then((newTeam) => {
+  .save(team)
+  .then((newTeam) => {
       if(newTeam) {
         res.status(201).json(newTeam)
       } else {

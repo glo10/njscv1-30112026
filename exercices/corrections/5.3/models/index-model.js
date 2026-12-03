@@ -1,5 +1,4 @@
-process.loadEnvFile();
-const { PORT } = process.env;
+const PORT = process.env.PORT || 5300;
 export const documentation = [
   {
     route: "/teams",

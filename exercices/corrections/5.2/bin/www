@@ -3,9 +3,9 @@
 /**
  * Module dependencies.
  */
-
+const { join } = require('node:path')
 const { loadEnvFile } = require('node:process');
-loadEnvFile('./.env');
+loadEnvFile(join(__dirname, '..', '.env'));
 const app = require('../app');
 const debug = require('debug')('5.1:server');
 const http = require('http');
