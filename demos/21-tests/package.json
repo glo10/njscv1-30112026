@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "vitest"
+    "test": "vitest",
+    "e2e": "cypress open"
   },
   "keywords": [],
   "author": "",
