@@ -80,28 +80,38 @@ Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 - [Express utilisation middleware](https://expressjs.com/fr/guide/using-middleware.html)
 - [Express moteur de template](https://expressjs.com/fr/guide/using-template-engines.html)
 
-## Moteurs de template
+### Moteurs de template
 
 - [EJS](https://ejs.co/docs/)
 - [PUG](https://pugjs.org/api/getting-started.html)
 
-### MongoDB
+### Les bases de données
+
+#### MongoDB
 
 - [Documentation avec l'utilisation de Node](https://www.mongodb.com/docs/languages/javascript/)
 - [Mongoose](https://www.mongodb.com/developer/languages/javascript/getting-started-with-mongodb-and-mongoose/)
 
-### Module SQLite avec Node
+#### Module SQLite avec Node
 
 - Depuis Node ***V23.1.0***, il y a la dépendance [*node:sqlite*](https://nodejs.org/api/sqlite.html) interne
 - Sinon l'utilisation du module externe [sqlite3](https://www.npmjs.com/package/sqlite3)
 
-### Module MySQL avec Node
+#### Module MySQL avec Node
 
 - [Documentation](https://sidorares.github.io/node-mysql2/docs)
 
-### Module PostgreSQL avec Node
+#### Module PostgreSQL avec Node
 
 - [Module pg pour se connecter à un serveur de base de données PostgreSQL](https://www.npmjs.com/package/pg)
+
+### Module pour SQL Server
+
+- [Module mssql pour se connecter à une BDD Oracle](https://github.com/tediousjs/node-mssql)
+
+### Module pour Oracle
+
+- [Module oracledb pour se connecter à une BDD Oracle](npmjs.com/package/oracledb)
 
 ### Socket IO
 

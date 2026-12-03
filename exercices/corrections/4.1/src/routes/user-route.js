@@ -2,12 +2,20 @@ const PORT = process.env.PORT
 export const routes = [
   {
     route: "GET /users",
-    description: "User list",
+    description: "Get all users",
     path: `http://localhost:${PORT}/users`,
   },
   {
-    route: " GET /users/?id=",
-    description: "One user",
+    route: "GET /users/?id=",
+    description: "Get one user",
+    schema: {
+      id: "number",
+    },
+    path: `http://localhost:${PORT}/users/?id=`,
+  },
+  {
+    route: "DELETE /users/?id=",
+    description: "Delete one user",
     schema: {
       id: "number",
     },
