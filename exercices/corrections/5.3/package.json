@@ -8,10 +8,10 @@
     "test": "vitest",
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "add:psg": "curl -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"id\\\":3,\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
-    "find:psg": "curl http://localhost:5300/teams/3",
-    "find:all": "curl http://localhost:5300/teams",
-    "update:psg": "curl -X PUT http://localhost:5300/teams/3 -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"Paris Saint Germain\\\",\\\"country\\\":\\\"France\\\"}\""
+    "add:team": "curl -w \"\\n\" -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
+    "find:one": "curl -w \"\\n\" http://localhost:5300/teams/3",
+    "find:all": "curl -i http://localhost:5300/teams",
+    "update:one": "curl -i -X PUT http://localhost:5300/teams/3 -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"Paris Saint Germain\\\",\\\"country\\\":\\\"France\\\"}\""
   },
   "keywords": [],
   "author": "",

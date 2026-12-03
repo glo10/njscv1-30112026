@@ -1,7 +1,7 @@
 export const validateTeamMiddleware = (req, res, next) => {
     // Attention ici au niveau sécurité c'est light, il faudrait renforcer avec un control plus strict sur les données reçues
   const { name, country } = req.body;
-  if (req.method === "POST" && !req.body.id) {
+  if (req.method === "POST" && !req.body) {
     return res.status(400).json({
       message: "ID is required",
       success: false,
@@ -11,18 +11,19 @@ export const validateTeamMiddleware = (req, res, next) => {
   // TODO mutualiser vérifs name et country dont le code est similaire
   if (!name || typeof name !== "string" || name.trim() === "") {
     return res.status(400).json({
-      message: "name must have a value",
+      message: "name is required",
       success: false,
     });
   }
 
   if (!country || typeof country !== "string" || country.trim() === "") {
     return res.status(400).json({
-      message: "country must have a value",
+      message: "country is required",
       success: false,
     });
   }
 
+  // Nettoyage pour supprimer les espaces
   req.body.name = name.trim();
   req.body.country = country.trim();
   req.team = {...req.team, name, country }

@@ -56,6 +56,184 @@ export default app
 
 ```
 
+#### `exercices/corrections/5.3/controllers/index-controller.js`
+
+```javascript
+import { documentation } from "../models/index-model.js";
+export const getDocumentation = (_, res) => {
+  res.json({ routes: documentation, version: "2.3.0" });
+};
+```
+
+#### `exercices/corrections/5.3/controllers/teams-controller.js`
+
+```javascript
+import * as model from "../models/teams-model.js";
+export const findAll = (_, res) => {
+  model
+    .findAll()
+    .then((teams) => res.status(200).json(teams))
+    .catch(() => {
+      res.status(500).json({ message: "Teams not found", success: false });
+    });
+};
+
+export const findOne = (req, res) => {
+  const { id } = req.params;
+  model
+    .findOne(id)
+    .then((team) => {
+      if (team && team.id) {
+        res.status(200).json(team);
+      } else {
+        throw new Error(`Team with id ${id} not found`);
+      }
+    })
+    .catch(({message}) => {
+      res.status(404).json({ message, success: false });
+    });
+};
+
+export const save = async (req, res) => {
+  // team est ajouté par middleware validateTeamMiddleware() appelé par le router juste avant cette fonction
+  const { team } = req; 
+  model
+    .save(team)
+    .then((newTeam) => {
+      if(newTeam) {
+        res.status(201).json(newTeam)
+      } else {
+        throw new Error(`Failed to create a new team ${team.toString()}`)
+      }
+    })
+    .catch(({message}) => {
+      res.status(500).json({
+        message,
+        success: false,
+      });
+    });
+};
+
+export async function patch(id, partialData) {
+  id = Number(id);
+  if (!Number.isInteger(id) || id <= 0) {
+    throw new Error("Invalid team id");
+  }
+
+  if (
+    !partialData ||
+    typeof partialData !== "object" ||
+    Array.isArray(partialData)
+  ) {
+    throw new Error("Invalid team data");
+  }
+
+  const content = await readFile(filename, "utf8");
+  const teams = JSON.parse(content);
+
+  const index = teams.findIndex((t) => Number(t.id) === id);
+  if (index === -1) {
+    return null;
+  }
+
+  // On garde l'id et on copie ce qui avait avant plus le nouveau contenu, le nouveau contenu écrase les valeurs anciennes
+  const updatedTeam = {
+    ...teams[index],
+    ...partialData,
+    id: teams[index].id,
+  };
+
+  teams[index] = updatedTeam;
+  await writeFile(filename, JSON.stringify(teams, null, 2), "utf8");
+  return updatedTeam;
+}
+
+export async function update() {
+  const { id } = req.params;
+  id = Number(id);
+  if (!Number.isInteger(id) || id <= 0) {
+    throw new Error("Invalid team id");
+  }
+
+  if (!newData || typeof newData !== "object" || Array.isArray(newData)) {
+    throw new Error("Invalid team data");
+  }
+
+  if (typeof newData.name !== "string" || newData.name.trim() === "") {
+    throw new Error("Team name is required");
+  }
+
+  if (typeof newData.country !== "string" || newData.country.trim() === "") {
+    throw new Error("Team country is required");
+  }
+
+  // Attention idéalement vérifier ici req.body possède les propriétés attendues en déhors de name et country
+  model
+    .update(id, req.body)
+    .then((result) => {
+      if (result && result.team) {
+        res.status(200).json(team);
+      } else {
+        throw new Error("Team not found");
+      }
+    })
+    .catch(({ message }) => {
+      res.status(400).json({
+        message,
+        success: false,
+      });
+    });
+}
+
+```
+
+#### `exercices/corrections/5.3/data/teams.json`
+
+```json
+[
+  {
+    "id": 1,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 2,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 3,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 4,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 5,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 6,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "id": 7,
+    "name": "PSG",
+    "country": "France"
+  },
+  {
+    "name": "PSG",
+    "country": "France",
+    "id": 8
+  }
+]
+```
+
 #### `exercices/corrections/5.3/index.js`
 
 ```javascript
@@ -67,49 +245,13 @@ app.listen(PORT, () => {
 })
 ```
 
-#### `exercices/corrections/5.3/middlewares/index-controller.js`
-
-```javascript
-export const getDocumentation = (_, res) => {
-  const { PORT } = process.env;
-  const documentation = [
-    {
-      route: "GET /teams",
-      description: "Teams list",
-      example: `http://localhost:${PORT}/teams`,
-    },
-    {
-      route: " GET /teams/:id",
-      description: "One team",
-      schema: {
-        id: "String",
-      },
-      example: `http://localhost:${PORT}/teams/1`,
-    },
-    {
-      route: "POST /teams",
-      description: "Add a new team",
-      schema: {
-        type: "application/json",
-        body: {
-          name: "string",
-          country: "string",
-        },
-      },
-    },
-    //...
-  ];
-  res.json({ routes: documentation, version: "2.3.0" });
-};
-```
-
 #### `exercices/corrections/5.3/middlewares/team-middleware.js`
 
 ```javascript
 export const validateTeamMiddleware = (req, res, next) => {
     // Attention ici au niveau sécurité c'est light, il faudrait renforcer avec un control plus strict sur les données reçues
   const { name, country } = req.body;
-  if (req.method === "POST" && !req.body.id) {
+  if (req.method === "POST" && !req.body) {
     return res.status(400).json({
       message: "ID is required",
       success: false,
@@ -119,18 +261,19 @@ export const validateTeamMiddleware = (req, res, next) => {
   // TODO mutualiser vérifs name et country dont le code est similaire
   if (!name || typeof name !== "string" || name.trim() === "") {
     return res.status(400).json({
-      message: "name must have a value",
+      message: "name is required",
       success: false,
     });
   }
 
   if (!country || typeof country !== "string" || country.trim() === "") {
     return res.status(400).json({
-      message: "country must have a value",
+      message: "country is required",
       success: false,
     });
   }
 
+  // Nettoyage pour supprimer les espaces
   req.body.name = name.trim();
   req.body.country = country.trim();
   req.team = {...req.team, name, country }
@@ -149,6 +292,129 @@ export const checkIdMiddleware = (req, res, next) => {
 }
 ```
 
+#### `exercices/corrections/5.3/models/index-model.js`
+
+```javascript
+process.loadEnvFile();
+const { PORT } = process.env;
+export const documentation = [
+  {
+    route: "/teams",
+    method: "GET",
+    description: "GET teams",
+    example: `GET http://localhost:${PORT}/teams`,
+  },
+  {
+    route: "/teams/:id",
+    method: "GET",
+    description: "Get one team",
+    schema: {
+      id: "String",
+    },
+    example: `GET http://localhost:${PORT}/teams/1`,
+  },
+  {
+    route: "/teams",
+    method: "POST",
+    description: "Add a new team",
+    schema: {
+      type: "application/json",
+      body: {
+        name: "string",
+        country: "string",
+      },
+    },
+    example: `POST http://localhost:${PORT}/teams body : { "name": "Marseille",  "country": "France" }`,
+  },
+  {
+    route: "/teams/:id",
+    method: "PUT",
+    description: "Update the team from id",
+    schema: {
+      type: "application/json",
+      body: {
+        name: "string",
+        country: "string",
+      },
+    },
+    example: `PUT http://localhost:${PORT}/teams/1 body : { "name": "PSG",  "country": "France" }`,
+  }
+  //...etc.
+];
+
+```
+
+#### `exercices/corrections/5.3/models/teams-model.js`
+
+```javascript
+import { dirname, resolve } from "node:path";
+import { readFile, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+
+const filename = resolve(
+  dirname(fileURLToPath(import.meta.url)),
+  "..",
+  "data",
+  "teams.json",
+);
+
+export async function findAll() {
+  return readFile(filename)
+    .then((content) => JSON.parse(content))
+    .catch(() => []); // une promesse qui retourne un tableau vide
+}
+
+export async function findOne(id) {
+  return readFile(filename)
+    .then((content) => JSON.parse(content))
+    .then((teams) => {
+      return teams.find((t) => parseInt(t.id, 10) === parseInt(id, 10));
+    })
+    .catch(() => null) // idem que return null;
+}
+
+export async function save(team) {
+  if (!team) {
+    return null;
+  }
+  let teams = [];
+  try {
+    teams = await readFile(filename).then((content) =>
+      JSON.parse(content.toString()),
+    );
+  } catch (error) {
+    return null;
+  }
+  team.id = teams.length + 1;
+  teams.push(team);
+  return writeFile(filename, JSON.stringify(teams, null, 2))
+    .then(() => team) // () => team idem que function(team) { return team }
+    .catch(() => null);
+}
+
+export async function update(id, newData) {
+  try {
+    const content = await readFile(filename);
+    let teams = JSON.parse(content.toString());
+
+    const index = teams.findIndex(
+      (t) => parseInt(t.id, 10) === parseInt(id, 10),
+    );
+    if (index === -1) {
+      throw new Error("Team not found");
+    }
+
+    teams[index] = { ...teams[index], ...newData, id: teams[index].id };
+    await writeFile(filename, JSON.stringify(teams, null, 2));
+
+    return { team: teams[index] };
+  } catch (error) {
+    return error;
+  }
+}
+
+```
+
 #### `exercices/corrections/5.3/package.json`
 
 ```json
@@ -162,10 +428,10 @@ export const checkIdMiddleware = (req, res, next) => {
     "test": "vitest",
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "add:psg": "curl -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"id\\\":3,\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
-    "find:psg": "curl http://localhost:5300/teams/3",
-    "find:all": "curl http://localhost:5300/teams",
-    "update:psg": "curl -X PUT http://localhost:5300/teams/3 -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"Paris Saint Germain\\\",\\\"country\\\":\\\"France\\\"}\""
+    "add:team": "curl -w \"\\n\" -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
+    "find:one": "curl -w \"\\n\" http://localhost:5300/teams/3",
+    "find:all": "curl -i http://localhost:5300/teams",
+    "update:one": "curl -i -X PUT http://localhost:5300/teams/3 -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"Paris Saint Germain\\\",\\\"country\\\":\\\"France\\\"}\""
   },
   "keywords": [],
   "author": "",
@@ -236,7 +502,7 @@ export default gamesRouter;
 
 ```javascript
 import express from 'express'
-import { getDocumentation } from '../middlewares/index-controller.js'
+import { getDocumentation } from '../controllers/index-controller.js'
 const indexRouter = express.Router()
 indexRouter.get('/', getDocumentation)
 export default indexRouter
@@ -246,106 +512,14 @@ export default indexRouter
 
 ```javascript
 import express from "express";
-import { dirname, resolve } from "node:path";
-import { readFile, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
+
 import { checkIdMiddleware, validateTeamMiddleware } from "../middlewares/team-middleware.js";
-const teamsRouter = express.Router(); // Création du router
-const filename = resolve(
-  dirname(fileURLToPath(import.meta.url)),
-  "..",
-  "data",
-  "teams.json",
-);
+import { findAll, findOne, save } from "../controllers/teams-controller.js";
+const teamsRouter = express.Router();
 
-teamsRouter.get("/", (_, res) => {
-  readFile(filename)
-    .then((content) => JSON.parse(content))
-    .catch(() => []) // une promesse qui retourne un tableau vide
-    .then((teams) => {
-      res.status(200).json(teams);
-    });
-});
-
-teamsRouter.get("/:id", checkIdMiddleware, (req, res) => {
-  const { id } = req.params;
-  readFile(filename)
-    .then((content) => JSON.parse(content))
-    .then((teams) => {
-      const team = teams.find((t) => parseInt(t.id) === parseInt(id));
-      if (team) {
-        res.status(200).json(team);
-      }
-      res.status(404).json({ message: "Team not found", success: false });
-    })
-    .catch(() =>
-      res
-        .status(500)
-        .json({ success: false, message: `Can't get a team with ID ${id}` }),
-    );
-});
-
-teamsRouter.post("/", checkIdMiddleware, validateTeamMiddleware, async (req, res) => {
-  const { team } = req; // team a été ajouté par middleware validateTeamMiddleware
-  let teams = [];
-  try {
-    teams = await readFile(filename).then((content) =>
-      JSON.parse(content.toString()),
-    );
-  } catch (error) {}
-  teams.push(team);
-  writeFile(filename, JSON.stringify(teams, null, 2))
-    .then(() => {
-      res.status(201).json({ message: "Team created", success: true });
-    })
-    .catch(() => {
-      res
-        .status(500)
-        .json({ message: "Contact-us please support@", success: false });
-    });
-});
-
-// TODO ajouter les middlewares checkIdMiddleware et validateTeamMiddleware et refactoriser la réponse en conséquence
-teamsRouter.put("/:id", async (req, res) => {
-  const { id } = req.params;
-  const { name, country } = req.body;
-
-  if (!name || !country) {
-    return res.status(400).json({
-      message: "name and country required",
-      success: false,
-    });
-  }
-
-  try {
-    const content = await readFile(filename);
-    let teams = JSON.parse(content.toString());
-
-    const index = teams.findIndex((t) => parseInt(t.id) === parseInt(id));
-
-    if (index === -1) {
-      return res.status(404).json({
-        message: "Team not found",
-        success: false,
-      });
-    }
-
-    teams[index] = { ...teams[index], ...req.body, id: teams[index].id };
-
-    await writeFile(filename, JSON.stringify(teams, null, 2));
-
-    return res.status(200).json({
-      message: "Team updated successfully",
-      success: true,
-      team: teams[index],
-    });
-  } catch (error) {
-    return res.status(500).json({
-      message: "Contact-us please support@",
-      success: false,
-    });
-  }
-});
+teamsRouter.get("/", findAll);
+teamsRouter.get("/:id", checkIdMiddleware, findOne);
+teamsRouter.post("/", validateTeamMiddleware, save);
 export default teamsRouter;
 
 ```
