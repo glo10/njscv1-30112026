@@ -1,0 +1,27 @@
+{
+  "name": "6.1",
+  "version": "1.0.0",
+  "description": "Champions league API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "add:team": "curl -w \"\\n\" -X POST http://localhost:6100/teams -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
+    "find:one": "curl -w \"\\n\" http://localhost:6100/teams/8354455",
+    "find:all": "curl -i http://localhost:6100/teams"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.0",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -37,6 +37,7 @@ export const checkIdMiddleware = (req, res, next) => {
   req.team = {...req.team, id }
   if (!/\d+/.test(id)) {
     res.status(400).send({ success: false, message: `${id} must be a number` });
+  } else {
+    next();
   }
-  next();
 }

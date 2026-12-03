@@ -16,7 +16,7 @@ npm run dev
 
 <!-- AUTO-GENERATED -->
 
-### exercices/corrections/5.2/
+### exercices/corrections/5.2
 
 #### `exercices/corrections/5.2/app.js`
 

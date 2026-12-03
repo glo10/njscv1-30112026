@@ -1,0 +1,19 @@
+{
+  "name": "7.2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "mongodb-memory-server": "^11.4.0",
+    "mongoose": "^9.13.2",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

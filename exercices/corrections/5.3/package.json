@@ -7,7 +7,7 @@
   "scripts": {
     "test": "vitest",
     "start": "node index.js",
-    "dev": "node --watch index.js",
+    "dev": "node --watch --env-file=.env index.js",
     "add:team": "curl -w \"\\n\" -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
     "find:one": "curl -w \"\\n\" http://localhost:5300/teams/3",
     "find:all": "curl -i http://localhost:5300/teams",

@@ -25,7 +25,7 @@ npm run dev
 
 <!-- AUTO-GENERATED -->
 
-### exercices/corrections/3.4/
+### exercices/corrections/3.4
 
 #### `exercices/corrections/3.4/eslint.config.js`
 
@@ -57,9 +57,9 @@ export default defineConfig([
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "eslint": "^9.39.5",
-    "globals": "^17.12.0"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   }
 }
 

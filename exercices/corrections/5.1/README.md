@@ -16,7 +16,7 @@ npm run dev
 
 <!-- AUTO-GENERATED -->
 
-### exercices/corrections/5.1/
+### exercices/corrections/5.1
 
 #### `exercices/corrections/5.1/app.js`
 
@@ -83,10 +83,10 @@ module.exports = app;
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "SET DEBUG=5.1:* & npm start",
-    "dev:port": "SET DEBUG=5.1:* & SET PORT=8055 & npm start",
-    "dev:env": "node --env-file=.env --watch ./bin/www",
-    "start": "node --watch ./bin/www"
+    "start": "node ./bin/www",
+    "dev": "node --watch ./bin/www",
+    "dev:port": "SET DEBUG=5.1:* & SET PORT=5100 & npm start",
+    "dev:env": "node --env-file=.env --watch ./bin/www"
   },
   "dependencies": {
     "cookie-parser": "~1.4.7",

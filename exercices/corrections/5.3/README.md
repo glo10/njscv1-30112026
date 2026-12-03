@@ -23,7 +23,7 @@ Express a été installé avec `npm i express` et pas la CLI
 
 <!-- AUTO-GENERATED -->
 
-### exercices/corrections/5.3/
+### exercices/corrections/5.3
 
 #### `exercices/corrections/5.3/app.js`
 
@@ -98,8 +98,8 @@ export const save = async (req, res) => {
   // team est ajouté par middleware validateTeamMiddleware() appelé par le router juste avant cette fonction
   const { team } = req; 
   model
-    .save(team)
-    .then((newTeam) => {
+  .save(team)
+  .then((newTeam) => {
       if(newTeam) {
         res.status(201).json(newTeam)
       } else {
@@ -187,53 +187,6 @@ export async function update() {
 
 ```
 
-#### `exercices/corrections/5.3/data/teams.json`
-
-```json
-[
-  {
-    "id": 1,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 2,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 3,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 4,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 5,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 6,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "id": 7,
-    "name": "PSG",
-    "country": "France"
-  },
-  {
-    "name": "PSG",
-    "country": "France",
-    "id": 8
-  }
-]
-```
-
 #### `exercices/corrections/5.3/index.js`
 
 ```javascript
@@ -287,16 +240,16 @@ export const checkIdMiddleware = (req, res, next) => {
   req.team = {...req.team, id }
   if (!/\d+/.test(id)) {
     res.status(400).send({ success: false, message: `${id} must be a number` });
+  } else {
+    next();
   }
-  next();
 }
 ```
 
 #### `exercices/corrections/5.3/models/index-model.js`
 
 ```javascript
-process.loadEnvFile();
-const { PORT } = process.env;
+const PORT = process.env.PORT || 5300;
 export const documentation = [
   {
     route: "/teams",
@@ -383,13 +336,15 @@ export async function save(team) {
       JSON.parse(content.toString()),
     );
   } catch (error) {
-    return null;
+    teams = [];
   }
   team.id = teams.length + 1;
   teams.push(team);
   return writeFile(filename, JSON.stringify(teams, null, 2))
     .then(() => team) // () => team idem que function(team) { return team }
-    .catch(() => null);
+    .catch(() => {
+      return null
+    });
 }
 
 export async function update(id, newData) {
@@ -427,7 +382,7 @@ export async function update(id, newData) {
   "scripts": {
     "test": "vitest",
     "start": "node index.js",
-    "dev": "node --watch index.js",
+    "dev": "node --watch --env-file=.env index.js",
     "add:team": "curl -w \"\\n\" -X POST http://localhost:5300/teams -H \"Content-Type: application/json\" -d \"{\\\"name\\\":\\\"PSG\\\",\\\"country\\\":\\\"France\\\"}\"",
     "find:one": "curl -w \"\\n\" http://localhost:5300/teams/3",
     "find:all": "curl -i http://localhost:5300/teams",
