@@ -1,12 +1,17 @@
 import { mongoose} from 'mongoose'
 import UserModel from './schemas/user-model.js'
 process.loadEnvFile('.env')
-const res = await mongoose.connect(process.env.MONGO_DB_LOCAL)
-if(res.connection.readyState === 1) { // on est connecté ici
-    console.log('OK')
-} else {
-    console.log('KO')
+try {
+    const res = await mongoose.connect(process.env.MONGO_DB_LOCAL)
+    if(res.connection.readyState === 1) { // on est connecté ici
+        console.log('OK')
+    } else {
+       throw new Error('KO')
+    }
+} catch(error) {
+    process.exit(1)
 }
+
 const caro = new UserModel({ firstname: 'Caro', lastname: 'Caro', size: 185})
 // créer le document
 caro.save()
